@@ -19,4 +19,17 @@ class Manager extends Employee {
     describe() { 
         return `${this.name} manages a team of ${this.teamSize} in ${this.department}`;
     }
-}
+} 
+
+//Sample employees and managers 
+const employees = [ 
+    new Employee("Mirage", "Marketing"), 
+    new Employee("Octane", "Sales"), 
+    new Employee("New Castle", "Accounting"),
+];
+
+const managers = [ 
+    new Manager("Fuse", "Marketing", 6), 
+    new Manager("LifeLine", "Sales", 7),
+    new Manager("Caustic", "Accounting", 7),
+]

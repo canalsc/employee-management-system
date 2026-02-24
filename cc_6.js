@@ -8,4 +8,15 @@ class Employee {
     describe() { 
         return `${this.name} works in ${this.department}`;
     }
-};
+}; 
+
+//Subclass named manager that extends exployee with super() method 
+class Manager extends Employee { 
+    constructor(name, department, teamSize) { 
+        super(name, department); 
+        this.teamSize = teamSize;
+    } 
+    describe() { 
+        return `${this.name} manages a team of ${this.teamSize} in ${this.department}`;
+    }
+}

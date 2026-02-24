@@ -31,5 +31,20 @@ const employees = [
 const managers = [ 
     new Manager("Fuse", "Marketing", 6), 
     new Manager("LifeLine", "Sales", 7),
-    new Manager("Caustic", "Accounting", 7),
-]
+    new Manager("Caustic", "Accounting", 8),
+] 
+
+//New Class with a property 
+class Company { 
+    constructor() { 
+        this.employees = []; 
+    }; 
+    addEmployee(employees) { 
+        this.employees.push(employees); 
+    }; 
+    listEmployees() { 
+        for (const employee of this.employees) { 
+            console.log(employee.describe());
+        };
+    };
+};

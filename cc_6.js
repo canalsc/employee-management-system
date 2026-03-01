@@ -19,7 +19,7 @@ class Manager extends Employee {
     describe() { 
         return `${this.name} manages a team of ${this.teamSize} in ${this.department}`;
     }
-} 
+}; 
 
 //Sample employees and managers 
 const employees = [ 
@@ -32,19 +32,30 @@ const managers = [
     new Manager("Fuse", "Marketing", 6), 
     new Manager("LifeLine", "Sales", 7),
     new Manager("Caustic", "Accounting", 8),
-] 
+]; 
 
 //New Class with a property 
 class Company { 
-    constructor() { 
-        this.employees = []; 
+    constructor(employees) { 
+        this.employees = employees 
     }; 
-    addEmployee(employees) { 
-        this.employees.push(employees); 
-    }; 
+    addEmployee(name, department, teamSize) { 
+        this.employees.push(name, department, teamSize); 
+    };  
     listEmployees() { 
         for (const employee of this.employees) { 
             console.log(employee.describe());
         };
+    };
+}; 
+
+// Instantiate a Company object, add both employee and manager instances, and call listEmployees()
+const comp1 = new Company(["APEX Legends", "Gaming"]); 
+    listEmployees(); {
+        for (const emp of this.employees) { 
+            console.log(employees.describe()); 
+    }; 
+        for (const man of this.managers) { 
+            console.log(managers.describe());
     };
 };
